@@ -1,3 +1,8 @@
+---
+draft: "true"
+---
+
+
 i adore dead ends, and i’m not sure why. faces turning round and looking at you warily “what are you doing here, mon gar?” the point a bo mary is definitively marked? something about this one in les batignolles - the open space, the park, the tree, the classic parisienne building. the railway. 
 
 is because also so often there is a foxhole or a hidden passage of exit. or we desire one in fiction. 

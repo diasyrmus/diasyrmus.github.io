@@ -1,3 +1,7 @@
+---
+draft: "true"
+---
+
 
 Le dernière fois que j'ai mangé au restaurant était hier soir à 40 Maltby Street. Il y a plusieurs mois depuis la dernière fois j'y ai mangé, trop longtemps en fait. La vie arrive, une telle ou telle situation arrive, ou les évènements qui on déstabilisent, et les bonnes choses habituelles on laissent. La vie devient plus pauvre.
 
