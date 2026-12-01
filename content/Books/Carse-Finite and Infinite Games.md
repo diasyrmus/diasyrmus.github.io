@@ -1,11 +1,11 @@
 ---
 kindle-bookId: '19739'
-kindle-title: 'Enemies and Neighbours: Arabs and Jews in Palestine and Israel, 1917-2017'
-kindle-author: Ian Black
-kindle-highlightsCount: 4
-kindle-asin: B073XXMF3L
-kindle-lastAnnotatedDate: '2023-12-20'
-kindle-bookImageUrl: 'https://m.media-amazon.com/images/I/81EJ8G3M41L._SX1024.jpg'
+kindle-title: 'Finite and Infinite Games: James Carse'
+kindle-author: James Carse
+kindle-highlightsCount: 25
+kindle-asin: B006W45M38
+kindle-lastAnnotatedDate: '2026-07-20'
+kindle-bookImageUrl: 'https://m.media-amazon.com/images/I/71XEiUqFROL._SX1024.jpg'
 ---
 # Finite and Infinite Games
 ## Metadata
@@ -27,6 +27,12 @@ Finite games can be played within an infinite game, but an infinite game cannot 
 Really? Cricket, cycling - both contain eternal battles.
 
 ---
+Finite players play within boundaries; infinite players play with boundaries. — location: [119](kindle://book?action=open&asin=B006W45M38&location=119) ^ref-21134
+
+---
+In slavery, for example, or severe political oppression, the refusal to play the demanded role may be paid for with terrible suffering or death. Even in this last, extreme case we must still concede that whoever takes up the commanded role does so by choice. Certainly the price for refusing it is high, but that there is a price at all points to the fact that oppressors themselves acknowledge that even the weakest of their subjects must agree to be oppressed. If the subjects were unresisting puppets or automatons, no threat would be necessary, and no price would be paid—thus the satire of the putative ideal of oppressors in Huxley’s Gammas, Orwell’s Proles, and Rossum’s Universal Robots (Capek). — location: [130](kindle://book?action=open&asin=B006W45M38&location=130) ^ref-60824
+
+---
 On the contrary, when we are playful with each other we relate as free persons, and the relationship is open to surprise; everything that happens is of consequence. It is, in fact, seriousness that closes itself to consequence, for seriousness is a dread of the unpredictable outcome of open possibility. To be serious is to press for a specified conclusion. To be playful is to allow for possibility whatever the cost to oneself. — location: [179](kindle://book?action=open&asin=B006W45M38&location=179) ^ref-41149
 
 ---
@@ -37,6 +43,9 @@ Immortality is serious and in no way playful. — location: [288](kindle://book?
 
 ---
 One’s actions can have no consequence beyond themselves. There are no surprises in the afterworld. — location: [288](kindle://book?action=open&asin=B006W45M38&location=288) ^ref-13151
+
+---
+Power is always measured in units of comparison. In fact, it is a term of competition: How much resistance can I overcome relative to others? — location: [343](kindle://book?action=open&asin=B006W45M38&location=343) ^ref-63954
 
 ---
 but we do not play against reality; we play according to reality. — location: [368](kindle://book?action=open&asin=B006W45M38&location=368) ^ref-57819

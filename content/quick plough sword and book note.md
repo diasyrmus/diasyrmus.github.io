@@ -1,0 +1,1 @@
+the point about the importance of separation of church and politics reminded me of that pivotal event described in World at First Light (or whatever it was) where Pope Clement (or whoever it was) agreed to see Emperor Fredigond (or etc) and made him kneel.
