@@ -1,3 +1,9 @@
+---
+draft: "false"
+tags:
+  - ploughswordbook
+---
+
 
 > A contingent regularity in one small part of nature – our own mental habits – is in a way echoed, multiplied a thousandfold, in nature. 
 > p139

@@ -1,6 +1,9 @@
 ---
 tags:
   - ploughswordbook
+draft: "false"
+title: fully human
+date: 2026-09-18
 ---
 
 

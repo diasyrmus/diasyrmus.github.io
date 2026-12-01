@@ -1,3 +1,8 @@
+---
+draft: "true"
+---
+
+
 what a shitty thing to do, why would i be interested in reading something mediated through such a personality? what is the imaginative interest in people who would behave so horrible to a child *and* presented as an experimental way of looking at how character and the book around them is constructed?
 
 this was at the time when there was some debate about YA or was it BookTok or both? readers not wanting to read about 'bad' characters and accusations of a lack of maturity. so raised some questions about my response.
