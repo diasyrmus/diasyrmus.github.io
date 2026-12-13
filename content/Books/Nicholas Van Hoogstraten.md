@@ -7,13 +7,13 @@ tags:
 full-title: 'Nicholas Van Hoogstraten: Blood and Retribution'
 asin: B0078XGXRG
 highlights: 33
-notes: 16
+notes: 15
 kindle-sync: notebook
 ---
 
 ![Nicholas Van Hoogstraten](https://m.media-amazon.com/images/I/819XEvAWGQL._SY400_.jpg)
 
-**MIKE WALSH DON JORDAN** · 33 highlights, 16 notes · last read 1 August 2020 · [Open in Kindle](kindle://book?action=open&asin=B0078XGXRG)
+**MIKE WALSH DON JORDAN** · 33 highlights, 15 notes · last read 1 August 2020 · [Open in Kindle](kindle://book?action=open&asin=B0078XGXRG)
 
 ## Highlights
 
@@ -144,8 +144,6 @@ the actual universe is best defined by brutal violence 'whatever is necessary' a
 he is peculiarly honest - S's point about the Jesuits?
 
 law is a fallen version of his morality
-
-<small>Note · [Location 1252](kindle://book?action=open&asin=B0078XGXRG&location=1252)</small>
 
 author locates the religion mysticism elsewhere but I'd need to see eschatological questioning based around the deal. deals for NH seem to be more about accumulating wealth.
 

@@ -839,8 +839,6 @@ See Perry Anderson in lrb
 
 ^loc-9889
 
-<small>Note · [Location 9890](kindle://book?action=open&asin=B079NT75YZ&location=9890)</small>
-
 For whom
 
 > The Cameron government talked a good game, but was less quick to act.

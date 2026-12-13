@@ -7,13 +7,13 @@ tags:
 full-title: 'Syllabus: The Remarkable, Unremarkable Document That Changes Everything (Skills for Scholars)'
 asin: B08CBP5DGV
 highlights: 68
-notes: 15
+notes: 14
 kindle-sync: notebook
 ---
 
 ![Syllabus](https://m.media-amazon.com/images/I/71oSNx7f-qL._SY400_.jpg)
 
-**William Germano and Kit Nicholls** · 68 highlights, 15 notes · last read 16 August 2025 · [Open in Kindle](kindle://book?action=open&asin=B08CBP5DGV)
+**William Germano and Kit Nicholls** · 68 highlights, 14 notes · last read 16 August 2025 · [Open in Kindle](kindle://book?action=open&asin=B08CBP5DGV)
 
 ## Highlights
 
@@ -82,10 +82,6 @@ How to avoid laziness. Fist create time to do actual work. Show people what you 
 ^loc-532
 
 \# Epistemic-health
-
-<small>Note · [Location 534](kindle://book?action=open&asin=B08CBP5DGV&location=534)</small>
-
-\# epistemic health
 
 > but those minds are housed in bodies.
 >
@@ -268,8 +264,6 @@ One of Adam Elkus’ good faith spaces.
 > <small>🟡 [Location 1510](kindle://book?action=open&asin=B08CBP5DGV&location=1510)</small>
 
 ^loc-1510
-
-<small>Note · [Location 1511](kindle://book?action=open&asin=B08CBP5DGV&location=1511)</small>
 
 What is product's lingua franca? A glossary of terms.
 

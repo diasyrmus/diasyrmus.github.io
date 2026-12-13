@@ -7,13 +7,13 @@ tags:
 full-title: 'Dialectic of Enlightenment: Philosophical Fragments (Cultural Memory in the Present)'
 asin: B011U1P03Y
 highlights: 68
-notes: 26
+notes: 25
 kindle-sync: notebook
 ---
 
 ![Dialectic of Enlightenment](https://m.media-amazon.com/images/I/81I1YP8AHJL._SY400_.jpg)
 
-**Max Horkheimer, Theodor W Adorno, Gunzelin Schmid Noeri, and Edmund Jephcott** · 68 highlights, 26 notes · last read 8 January 2018 · [Open in Kindle](kindle://book?action=open&asin=B011U1P03Y)
+**Max Horkheimer, Theodor W Adorno, Gunzelin Schmid Noeri, and Edmund Jephcott** · 68 highlights, 25 notes · last read 8 January 2018 · [Open in Kindle](kindle://book?action=open&asin=B011U1P03Y)
 
 ## Highlights
 
@@ -63,17 +63,13 @@ does he mean fertile ground or unreceptive ground? context suggests former.
 
 ^loc-110
 
-<small>Note · 🩷 [Location 114](kindle://book?action=open&asin=B011U1P03Y&location=114)</small>
-
-so forfeiting the dialectic? how do you avoid progressivism here?
-
 > In the mysterious willingness of the technologically educated masses to fall under the spell of any despotism, in its self-destructive affinity to nationalist paranoia, in all this uncomprehended senselessness the weakness of contemporary theoretical understanding is evident.
 >
 > <small>🩷 [Location 114](kindle://book?action=open&asin=B011U1P03Y&location=114)</small>
 
-^loc-114-2
+^loc-114
 
-<small>Note · [Location 117](kindle://book?action=open&asin=B011U1P03Y&location=117)</small>
+so forfeiting the dialectic? how do you avoid progressivism here?
 
 that's a v specifically nazi german defining characteristic.
 

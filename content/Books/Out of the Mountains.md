@@ -110,15 +110,13 @@ became communards
 
 ^loc-551
 
-<small>Note · 🔵 [Location 552](kindle://book?action=open&asin=B00DY3FFMS&location=552)</small>
-
-Updated to 11 billion the last time I looked.
-
 > Still, that’s a lot of people—about a twelve fold increase in just three centuries.
 >
 > <small>🔵 [Location 552](kindle://book?action=open&asin=B00DY3FFMS&location=552)</small>
 
-^loc-552-2
+^loc-552
+
+Updated to 11 billion the last time I looked.
 
 > In 1800, for example, only 3 percent of people lived in a city with 1 million inhabitants or more; by the year 2000, 47 percent of the global population lived in cities this size.
 >
@@ -1094,8 +1092,6 @@ cadastral stuff
 > <small>🟡 [Location 4479](kindle://book?action=open&asin=B00DY3FFMS&location=4479)</small>
 
 ^loc-4479
-
-<small>Note · [Location 4481](kindle://book?action=open&asin=B00DY3FFMS&location=4481)</small>
 
 see section on jane jacobs in seeing like a state tho.
 

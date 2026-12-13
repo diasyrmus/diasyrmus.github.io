@@ -343,8 +343,6 @@ It is thisthat alloaws These sorts to see themselves as anti estabishment
 
 ^loc-2150
 
-<small>Note · [Location 2151](kindle://book?action=open&asin=B078SKFJMK&location=2151)</small>
-
 Founding fatheralmost
 
 > The wartime internationalist spirit of combination disappeared with victory. Lend-Lease was suddenly ended after August 1945. That meant that the United Kingdom would have to start buying imports from the USA again, before it had the chance to build up its export trade. The British view of matters was very different to that of the USA or its allies. They insisted they were first into the war and ought to be recompensed for this. The British wanted the Americans to pay for British orders and investments in arms in the USA before 1942, when Lend-Lease kicked in. They also wanted the supplies and services rendered in return for deferred payment (in effect loans), especially in India and Egypt, to be turned in part into gifts. But neither the Americans nor those territories which had in effect lent the United Kingdom vast sums were having this. The British were forced to take out a loan from the USA, of around £1 billion, in order to continue to import necessities which could only come from the USA, and which they could not pay for because of the wartime mobilization, which had prioritized British arms production over exports.

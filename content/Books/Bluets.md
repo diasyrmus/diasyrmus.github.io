@@ -6,13 +6,13 @@ tags:
 - books
 asin: B007NYTSA4
 highlights: 16
-notes: 6
+notes: 3
 kindle-sync: notebook
 ---
 
 ![Bluets](https://m.media-amazon.com/images/I/81BtprVRpEL._SY400_.jpg)
 
-**Maggie Nelson** · 16 highlights, 6 notes · last read 20 April 2025 · [Open in Kindle](kindle://book?action=open&asin=B007NYTSA4)
+**Maggie Nelson** · 16 highlights, 3 notes · last read 20 April 2025 · [Open in Kindle](kindle://book?action=open&asin=B007NYTSA4)
 
 ## Highlights
 
@@ -27,10 +27,6 @@ kindle-sync: notebook
 > <small>🟡 [Location 45](kindle://book?action=open&asin=B007NYTSA4&location=45)</small>
 
 ^loc-45
-
-Michon in wintder mythologjes sskociates this with an early attempt of paganism to understand god  -  the conversion of an empty pgan space to one swith meaning
-
-<small>Note · [Location 46](kindle://book?action=open&asin=B007NYTSA4&location=46)</small>
 
 Michon in wintder mythologjes sskociates this with an early attempt of paganism to understand god  -  the conversion of an empty pgan space to one swith meaning
 
@@ -90,10 +86,6 @@ Michon in wintder mythologjes sskociates this with an early attempt of paganism 
 
 Pialat
 
-<small>Note · [Location 341](kindle://book?action=open&asin=B007NYTSA4&location=341)</small>
-
-Pialat
-
 > “There is simply no way that a year from now you’re going to feel the way you feel today,” a different therapist said to me last year at this time. But though I have learned to act as if I feel differently, the truth is that my feelings haven’t really changed. 101. “The years of the second war,
 >
 > <small>🟡 [Location 345](kindle://book?action=open&asin=B007NYTSA4&location=345)</small>
@@ -105,10 +97,6 @@ Pialat
 > <small>🟡 [Location 348](kindle://book?action=open&asin=B007NYTSA4&location=348)</small>
 
 ^loc-348
-
-Lol
-
-<small>Note · [Location 350](kindle://book?action=open&asin=B007NYTSA4&location=350)</small>
 
 Lol
 

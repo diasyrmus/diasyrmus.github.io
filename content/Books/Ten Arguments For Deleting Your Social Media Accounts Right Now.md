@@ -72,15 +72,13 @@ How
 
 ^loc-441
 
-<small>Note · [Location 443](kindle://book?action=open&asin=B079RXHTYR&location=443)</small>
-
-Sentimental philosophy
-
 > Maybe free will exists when our adaptation to each other and the world has an exceptionally creative quality.
 >
 > <small>🟡 [Location 443](kindle://book?action=open&asin=B079RXHTYR&location=443)</small>
 
-^loc-443-2
+^loc-443
+
+Sentimental philosophy
 
 > People are clustered into paranoia peer groups because then they can be more easily and predictably swayed. The clustering is automatic, sterile, and, as always, weirdly innocent.
 >

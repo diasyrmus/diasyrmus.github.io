@@ -223,8 +223,6 @@ oh of apotheosis
 
 ^loc-1899
 
-<small>Note · [Location 1900](kindle://book?action=open&asin=B0GLGZ6R9B&location=1900)</small>
-
 -_-
 
 > writing out a universal grammar

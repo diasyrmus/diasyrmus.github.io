@@ -263,8 +263,6 @@ fucking ukip
 
 ^loc-1756
 
-<small>Note · [Location 1757](kindle://book?action=open&asin=B00G2DO172&location=1757)</small>
-
 soil! linkijng power and legitimacy to the earth
 
 > The key to situating ‘official nationalism’ – willed merger of nation and dynastic empire – is to remember that it developed after, and in reaction to, the popular national movements proliferating in Europe since the 1820s. If these nationalisms were modelled on American and French histories, so now they became modular in turn.
