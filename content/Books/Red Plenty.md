@@ -6,16 +6,22 @@ tags:
 - books
 full-title: 'Red Plenty: ''Bizarre and quite brilliant.'' Dominic Sandbrook, host of THE REST IS HISTORY'
 asin: B0044DEFSC
-highlights: 2
+highlights: 3
 notes: 0
 kindle-sync: notebook
 ---
 
 ![Red Plenty](https://m.media-amazon.com/images/I/81J3zMdf3hL._SY400_.jpg)
 
-**Francis Spufford** · 2 highlights · last read 11 April 2026 · [Open in Kindle](kindle://book?action=open&asin=B0044DEFSC)
+**Francis Spufford** · 3 highlights · last read 11 April 2026 · [Open in Kindle](kindle://book?action=open&asin=B0044DEFSC)
 
 ## Highlights
+
+> justified optimism, based firmly on the foundations of science. The ascent towards communist abundance’, he snapped, ‘is a profound historical
+>
+> <small>[Location 1842](kindle://book?action=open&asin=B0044DEFSC&location=1842)</small>
+
+^loc-1842
 
 > ‘Do not worry, my soul,’ said the wise wife. ‘Go to sleep. The morning is wiser than the evening.’
 >

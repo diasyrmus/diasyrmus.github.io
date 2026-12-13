@@ -5,14 +5,14 @@ date: '2026-01-26'
 tags:
 - books
 asin: B01LZ01AC8
-highlights: 6
+highlights: 7
 notes: 1
 kindle-sync: notebook
 ---
 
 ![Medieval Europe](https://m.media-amazon.com/images/I/91xn2Jb0qTL._SY400_.jpg)
 
-**Chris Wickham** · 6 highlights, 1 note · last read 26 January 2026 · [Open in Kindle](kindle://book?action=open&asin=B01LZ01AC8)
+**Chris Wickham** · 7 highlights, 1 note · last read 26 January 2026 · [Open in Kindle](kindle://book?action=open&asin=B01LZ01AC8)
 
 ## Highlights
 
@@ -21,6 +21,12 @@ kindle-sync: notebook
 > <small>🟡 [Location 242](kindle://book?action=open&asin=B01LZ01AC8&location=242)</small>
 
 ^loc-242
+
+> does not go to; it goes from. Furthermore, as far as I am concerned, the medieval period, full of energy as it was, is interesting in and
+>
+> <small>[Location 242](kindle://book?action=open&asin=B01LZ01AC8&location=242)</small>
+
+^loc-242-2
 
 > The fall of the Roman empire in the west in the fifth century, the crisis of the eastern empire when it confronted the rise of Islam in the seventh, the forcefulness of the Carolingian experiment in very large-scale moralised government in the late eighth and ninth, the expansion of Christianity in northern and eastern Europe in (especially) the tenth, the radical decentralisation of political power in the west in the eleventh, the demographic and economic expansion of the tenth to thirteenth, the reconstruction of political and religious power in the west in the twelfth and thirteenth, the eclipse of Byzantium in the same period, the Black Death and the development of state structures in the fourteenth, and the emergence of a wider popular engagement with the public sphere in the late fourteenth and fifteenth:
 >
@@ -39,6 +45,24 @@ kindle-sync: notebook
 > <small>🟡 [Location 665](kindle://book?action=open&asin=B01LZ01AC8&location=665)</small>
 
 ^loc-665
+
+he
+
+hes s
+
+hes so goo
+
+hes so good axt
+
+hes so good a
+
+hes so good at thi
+
+hes so good at this
+
+he so good at this
+
+he' so good at this
 
 he's so good at this
 
