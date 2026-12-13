@@ -1,11 +1,24 @@
-# Europe at Midnight
+---
+title: Europe at Midnight
+author: Dave Hutchinson
+date: '2019-04-20'
+tags:
+- books
+full-title: Europe at Midnight (The Fractured Europe Sequence Book 2)
+asin: B015G5LCNC
+highlights: 1
+notes: 0
+kindle-sync: notebook
+---
 
-![rw-book-cover](https://images-na.ssl-images-amazon.com/images/I/51u172oQJHL._SL200_.jpg)
+![Europe at Midnight](https://m.media-amazon.com/images/I/91xG8fqf9VL._SY400_.jpg)
 
-## Metadata
-- Author: [[Dave Hutchinson]]
-- Full Title: Europe at Midnight
-- Category: #books
+**Dave Hutchinson** · 1 highlight · last read 20 April 2019 · [Open in Kindle](kindle://book?action=open&asin=B015G5LCNC)
 
 ## Highlights
-- It was no wonder she had been able to work out so much of the nature of the Campus just by looking around her; it had been an illusion which was only convincing to those inside it. ([Location 4075](https://readwise.io/to_kindle?action=open&asin=B015G5LCNC&location=4075))
+
+> It was no wonder she had been able to work out so much of the nature of the Campus just by looking around her; it had been an illusion which was only convincing to those inside it.
+>
+> <small>🟡 [Location 4075](kindle://book?action=open&asin=B015G5LCNC&location=4075)</small>
+
+^loc-4075

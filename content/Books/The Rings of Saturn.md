@@ -1,13 +1,26 @@
-# The Rings of Saturn
+---
+title: The Rings of Saturn
+author: W.G. Sebald and Michael Hulse
+date: '2015-06-13'
+tags:
+- books
+full-title: 'The Rings of Saturn: A haunting walk through Suffolk meditating on history, exile and loss'
+asin: B00EALFQ72
+highlights: 1
+notes: 1
+kindle-sync: notebook
+---
 
-![rw-book-cover](https://images-na.ssl-images-amazon.com/images/I/41Cx7BKVwRL._SL200_.jpg)
+![The Rings of Saturn](https://m.media-amazon.com/images/I/71op15kYraL._SY400_.jpg)
 
-## Metadata
-- Author: [[W G Sebald, Rajiv Elpe, and Michael Hulse]]
-- Full Title: The Rings of Saturn
-- Category: #books
+**W.G. Sebald and Michael Hulse** · 1 highlight, 1 note · last read 13 June 2015 · [Open in Kindle](kindle://book?action=open&asin=B00EALFQ72)
 
 ## Highlights
-- parlous loftiness ([Location 204](https://readwise.io/to_kindle?action=open&asin=B00EALFQ72&location=204))
-    - Tags: [[blue]] 
-    - Note: nope.
+
+> parlous loftiness
+>
+> <small>🔵 [Location 204](kindle://book?action=open&asin=B00EALFQ72&location=204)</small>
+
+^loc-204
+
+nope.

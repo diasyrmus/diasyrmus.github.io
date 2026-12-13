@@ -1,12 +1,26 @@
-# Dissolution
+---
+title: Dissolution
+author: C. J. Sansom
+date: '2024-05-06'
+tags:
+- books
+full-title: 'Dissolution: A Darkly Atmospheric Murder Mystery from the Bestselling Historical Series (The Shardlake Series Book 1)'
+asin: B003O86FM2
+highlights: 1
+notes: 1
+kindle-sync: notebook
+---
 
-![rw-book-cover](https://images-na.ssl-images-amazon.com/images/I/51%2BIPsm1H7L._SL200_.jpg)
+![Dissolution](https://m.media-amazon.com/images/I/81HraA2YEYL._SY400_.jpg)
 
-## Metadata
-- Author: [[C. J. Sansom]]
-- Full Title: Dissolution
-- Category: #books
+**C. J. Sansom** · 1 highlight, 1 note · last read 6 May 2024 · [Open in Kindle](kindle://book?action=open&asin=B003O86FM2)
 
 ## Highlights
-- Yet Singleton had been killed in a passion, and I could see no passion in the bursar save for figuring and money, ([Location 4320](https://readwise.io/to_kindle?action=open&asin=B003O86FM2&location=4320))
-    - Note: I thought he had been "executed" in a planned way
+
+> Yet Singleton had been killed in a passion, and I could see no passion in the bursar save for figuring and money,
+>
+> <small>🟡 [Location 4320](kindle://book?action=open&asin=B003O86FM2&location=4320)</small>
+
+^loc-4320
+
+I thought he had been "executed" in a planned way

@@ -1,11 +1,24 @@
-# Death on the Nile
+---
+title: Death on the Nile
+author: Agatha Christie
+date: '2022-02-10'
+tags:
+- books
+full-title: 'Death on the Nile: The classic murder mystery from the Queen of Crime (Hercule Poirot Series Book 17)'
+asin: B0046RE5HW
+highlights: 1
+notes: 0
+kindle-sync: notebook
+---
 
-![rw-book-cover](https://images-na.ssl-images-amazon.com/images/I/51yT2PbxlYL._SL200_.jpg)
+![Death on the Nile](https://m.media-amazon.com/images/I/81mSaLUi4DL._SY400_.jpg)
 
-## Metadata
-- Author: [[Agatha Christie]]
-- Full Title: Death on the Nile
-- Category: #books
+**Agatha Christie** · 1 highlight · last read 10 February 2022 · [Open in Kindle](kindle://book?action=open&asin=B0046RE5HW)
 
 ## Highlights
-- Before them stood Linnet and her husband. Her arm was in his, her face lifted–a typical face of the new civilization, intelligent, curious, untouched by the past. ([Location 1476](https://readwise.io/to_kindle?action=open&asin=B0046RE5HW&location=1476))
+
+> Before them stood Linnet and her husband. Her arm was in his, her face lifted–a typical face of the new civilization, intelligent, curious, untouched by the past.
+>
+> <small>🟡 [Location 1476](kindle://book?action=open&asin=B0046RE5HW&location=1476)</small>
+
+^loc-1476

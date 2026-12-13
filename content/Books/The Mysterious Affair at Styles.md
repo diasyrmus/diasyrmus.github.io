@@ -1,11 +1,24 @@
-# The Mysterious Affair at Styles
+---
+title: The Mysterious Affair at Styles
+author: Agatha Christie
+date: '2025-12-09'
+tags:
+- books
+full-title: The Mysterious Affair at Styles (Hercule Poirot Book 1)
+asin: B075QDBCKF
+highlights: 1
+notes: 0
+kindle-sync: notebook
+---
 
-![rw-book-cover](https://images-na.ssl-images-amazon.com/images/I/41CepjRtveL._SL200_.jpg)
+![The Mysterious Affair at Styles](https://m.media-amazon.com/images/I/91ju-388Q6L._SY400_.jpg)
 
-## Metadata
-- Author: [[Agatha Christie]]
-- Full Title: The Mysterious Affair at Styles
-- Category: #books
+**Agatha Christie** · 1 highlight · last read 9 December 2025 · [Open in Kindle](kindle://book?action=open&asin=B075QDBCKF)
 
 ## Highlights
-- Now there is no murder without a motive." ([Location 1906](https://readwise.io/to_kindle?action=open&asin=B075QDBCKF&location=1906))
+
+> Now there is no murder without a motive."
+>
+> <small>🟡 [Location 1906](kindle://book?action=open&asin=B075QDBCKF&location=1906)</small>
+
+^loc-1906
