@@ -1,5 +1,19 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
+import { QuartzFilterPlugin } from "./quartz/plugins/types"
+
+/**
+ * Only publish notes that have YAML front matter (a `---` block at the top).
+ * Notes written without front matter are treated as private notes or drafts
+ * and left out of the site. `draft: true` still works as before.
+ */
+const RemoveNotesWithoutFrontmatter: QuartzFilterPlugin = () => ({
+  name: "RemoveNotesWithoutFrontmatter",
+  shouldPublish(_ctx, [_tree, vfile]) {
+    const source = String(vfile.value ?? "").replace(/^\uFEFF/, "").trimStart()
+    return /^---[ \t]*\r?\n/.test(source)
+  },
+})
 
 /**
  * Quartz 4.0 Configuration
@@ -77,7 +91,7 @@ const config: QuartzConfig = {
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),
     ],
-    filters: [Plugin.RemoveDrafts()],
+    filters: [Plugin.RemoveDrafts(), RemoveNotesWithoutFrontmatter()],
     emitters: [
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
